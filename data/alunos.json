@@ -1,0 +1,30 @@
+[
+  {
+    "nome": "maria",
+    "email": "maria@gmail.com",
+    "matricula": "202135",
+    "data_nascimento": "10/08/1980",
+    "telefone": "6198875623",
+    "endereco": "qnl 10 conjunto j casa 12",
+    "cidade": "Brasília",
+    "estado": "DF",
+    "cep": "",
+    "curso": "Engenharia de Software",
+    "data_inscricao": "28/04/2026 21:15:52",
+    "id": "5d82f3be-dbcd-46bb-b8f4-cc8490d6563d"
+  },
+  {
+    "nome": "Jammes Santos",
+    "email": "jammes@gmail.com",
+    "matricula": "202136",
+    "data_nascimento": "05/02/1978",
+    "telefone": "6198978451",
+    "endereco": "Qnl 05 conjunto G casa 14",
+    "cidade": "Brasília",
+    "estado": "DF",
+    "cep": "72145123",
+    "curso": "Análise de Sistemas",
+    "data_inscricao": "28/04/2026 21:22:49",
+    "id": "775330d2-9fce-4fbb-87a7-42a120302179"
+  }
+]
